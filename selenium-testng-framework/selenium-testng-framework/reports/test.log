@@ -1,0 +1,123 @@
+2026-05-11 22:24:58 [main] INFO  com.framework.config.ConfigReader - config.properties loaded.
+2026-05-11 22:24:58 [main] INFO  com.framework.base.BaseTest - ===== SUITE START =====
+2026-05-11 22:24:58 [main] INFO  com.framework.utils.ReportManager - Reports initialised under: reports\2026-05-11_222458
+2026-05-11 22:24:59 [main] INFO  com.framework.base.BaseTest - ----- START: TC001_SuccessfulLogin -----
+2026-05-11 22:24:59 [main] INFO  com.framework.utils.ReportManager - Test started: TC001_SuccessfulLogin
+2026-05-11 22:24:59 [main] INFO  com.framework.base.DriverManager - Browser: chrome | headless: false
+2026-05-11 22:25:02 [main] INFO  com.framework.base.DriverManager - Driver initialised: ChromeDriver
+2026-05-11 22:25:03 [main] INFO  com.framework.base.BaseTest - URL: https://the-internet.herokuapp.com/login
+2026-05-11 22:25:07 [main] INFO  com.framework.utils.TestUtils - Screenshot [PASS/step_01] → reports\2026-05-11_222458\PASS\TC001_SuccessfulLogin\step_01.png
+2026-05-11 22:25:07 [main] INFO  com.framework.pages.LoginPage - enterUsername: 'tomsmith'
+2026-05-11 22:25:07 [main] INFO  com.framework.pages.LoginPage - type 'tomsmith'
+2026-05-11 22:25:08 [main] INFO  com.framework.pages.LoginPage - enterPassword: '****'
+2026-05-11 22:25:08 [main] INFO  com.framework.pages.LoginPage - type 'SuperSecretPassword!'
+2026-05-11 22:25:08 [main] INFO  com.framework.utils.TestUtils - Screenshot [PASS/step_02] → reports\2026-05-11_222458\PASS\TC001_SuccessfulLogin\step_02.png
+2026-05-11 22:25:08 [main] INFO  com.framework.pages.LoginPage - clickLogin
+2026-05-11 22:25:08 [main] INFO  com.framework.pages.LoginPage - click: element
+2026-05-11 22:25:09 [main] INFO  com.framework.utils.TestUtils - Screenshot [PASS/step_03] → reports\2026-05-11_222458\PASS\TC001_SuccessfulLogin\step_03.png
+2026-05-11 22:25:10 [main] INFO  com.framework.utils.TestUtils - Screenshot [PASS/final] → reports\2026-05-11_222458\PASS\TC001_SuccessfulLogin\final.png
+2026-05-11 22:25:10 [main] INFO  com.framework.base.BaseTest - ----- END: TC001_SuccessfulLogin | PASS -----
+2026-05-11 22:25:10 [main] INFO  com.framework.base.BaseTest - ----- START: TC002_InvalidCredentials -----
+2026-05-11 22:25:10 [main] INFO  com.framework.utils.ReportManager - Test started: TC002_InvalidCredentials
+2026-05-11 22:25:10 [main] INFO  com.framework.base.DriverManager - Browser: chrome | headless: false
+2026-05-11 22:25:11 [main] INFO  com.framework.base.DriverManager - Driver initialised: ChromeDriver
+2026-05-11 22:25:15 [main] INFO  com.framework.base.BaseTest - URL: https://the-internet.herokuapp.com/login
+2026-05-11 22:25:15 [main] INFO  com.framework.pages.LoginPage - enterUsername: 'wrong_user'
+2026-05-11 22:25:15 [main] INFO  com.framework.pages.LoginPage - type 'wrong_user'
+2026-05-11 22:25:16 [main] INFO  com.framework.pages.LoginPage - enterPassword: '****'
+2026-05-11 22:25:16 [main] INFO  com.framework.pages.LoginPage - type 'wrong_pass'
+2026-05-11 22:25:16 [main] INFO  com.framework.pages.LoginPage - clickLogin
+2026-05-11 22:25:16 [main] INFO  com.framework.pages.LoginPage - click: element
+2026-05-11 22:25:17 [main] INFO  com.framework.utils.TestUtils - Screenshot [FAIL/step_01] → reports\2026-05-11_222458\FAIL\TC002_InvalidCredentials\step_01.png
+2026-05-11 22:25:17 [main] INFO  com.framework.utils.TestUtils - Screenshot [PASS/final] → reports\2026-05-11_222458\PASS\TC002_InvalidCredentials\final.png
+2026-05-11 22:25:18 [main] INFO  com.framework.base.BaseTest - ----- END: TC002_InvalidCredentials | PASS -----
+2026-05-11 22:25:18 [main] INFO  com.framework.base.BaseTest - ----- START: TC003_EmptyCredentials -----
+2026-05-11 22:25:18 [main] INFO  com.framework.utils.ReportManager - Test started: TC003_EmptyCredentials
+2026-05-11 22:25:18 [main] INFO  com.framework.base.DriverManager - Browser: chrome | headless: false
+2026-05-11 22:25:19 [main] INFO  com.framework.base.DriverManager - Driver initialised: ChromeDriver
+2026-05-11 22:25:25 [main] INFO  com.framework.base.BaseTest - URL: https://the-internet.herokuapp.com/login
+2026-05-11 22:25:25 [main] INFO  com.framework.pages.LoginPage - enterUsername: ''
+2026-05-11 22:25:25 [main] INFO  com.framework.pages.LoginPage - type ''
+2026-05-11 22:25:25 [main] INFO  com.framework.pages.LoginPage - enterPassword: '****'
+2026-05-11 22:25:25 [main] INFO  com.framework.pages.LoginPage - type ''
+2026-05-11 22:25:25 [main] INFO  com.framework.pages.LoginPage - clickLogin
+2026-05-11 22:25:25 [main] INFO  com.framework.pages.LoginPage - click: element
+2026-05-11 22:25:26 [main] INFO  com.framework.utils.TestUtils - Screenshot [FAIL/step_01] → reports\2026-05-11_222458\FAIL\TC003_EmptyCredentials\step_01.png
+2026-05-11 22:25:26 [main] INFO  com.framework.utils.TestUtils - Screenshot [PASS/final] → reports\2026-05-11_222458\PASS\TC003_EmptyCredentials\final.png
+2026-05-11 22:25:27 [main] INFO  com.framework.base.BaseTest - ----- END: TC003_EmptyCredentials | PASS -----
+2026-05-11 22:25:27 [main] INFO  com.framework.base.BaseTest - ----- START: TC004_JsClickLogin -----
+2026-05-11 22:25:27 [main] INFO  com.framework.utils.ReportManager - Test started: TC004_JsClickLogin
+2026-05-11 22:25:27 [main] INFO  com.framework.base.DriverManager - Browser: chrome | headless: false
+2026-05-11 22:25:28 [main] INFO  com.framework.base.DriverManager - Driver initialised: ChromeDriver
+2026-05-11 22:25:36 [main] INFO  com.framework.base.BaseTest - URL: https://the-internet.herokuapp.com/login
+2026-05-11 22:25:36 [main] INFO  com.framework.pages.LoginPage - enterUsername: 'tomsmith'
+2026-05-11 22:25:36 [main] INFO  com.framework.pages.LoginPage - type 'tomsmith'
+2026-05-11 22:25:36 [main] INFO  com.framework.pages.LoginPage - enterPassword: '****'
+2026-05-11 22:25:36 [main] INFO  com.framework.pages.LoginPage - type 'SuperSecretPassword!'
+2026-05-11 22:25:36 [main] INFO  com.framework.utils.TestUtils - Screenshot [PASS/step_01] → reports\2026-05-11_222458\PASS\TC004_JsClickLogin\step_01.png
+2026-05-11 22:25:36 [main] INFO  com.framework.pages.LoginPage - jsClickLogin
+2026-05-11 22:25:36 [main] INFO  com.framework.utils.TestUtils - jsClick on element
+2026-05-11 22:25:37 [main] INFO  com.framework.utils.TestUtils - Screenshot [PASS/step_02] → reports\2026-05-11_222458\PASS\TC004_JsClickLogin\step_02.png
+2026-05-11 22:25:37 [main] INFO  com.framework.utils.TestUtils - Screenshot [PASS/final] → reports\2026-05-11_222458\PASS\TC004_JsClickLogin\final.png
+2026-05-11 22:25:38 [main] INFO  com.framework.base.BaseTest - ----- END: TC004_JsClickLogin | PASS -----
+2026-05-11 22:25:38 [main] INFO  com.framework.base.BaseTest - ----- START: TC005_Logout -----
+2026-05-11 22:25:38 [main] INFO  com.framework.utils.ReportManager - Test started: TC005_Logout
+2026-05-11 22:25:38 [main] INFO  com.framework.base.DriverManager - Browser: chrome | headless: false
+2026-05-11 22:25:39 [main] INFO  com.framework.base.DriverManager - Driver initialised: ChromeDriver
+2026-05-11 22:25:43 [main] INFO  com.framework.base.BaseTest - URL: https://the-internet.herokuapp.com/login
+2026-05-11 22:25:43 [main] INFO  com.framework.pages.LoginPage - enterUsername: 'tomsmith'
+2026-05-11 22:25:43 [main] INFO  com.framework.pages.LoginPage - type 'tomsmith'
+2026-05-11 22:25:43 [main] INFO  com.framework.pages.LoginPage - enterPassword: '****'
+2026-05-11 22:25:43 [main] INFO  com.framework.pages.LoginPage - type 'SuperSecretPassword!'
+2026-05-11 22:25:44 [main] INFO  com.framework.pages.LoginPage - clickLogin
+2026-05-11 22:25:44 [main] INFO  com.framework.pages.LoginPage - click: element
+2026-05-11 22:25:45 [main] INFO  com.framework.utils.TestUtils - Screenshot [PASS/step_01] → reports\2026-05-11_222458\PASS\TC005_Logout\step_01.png
+2026-05-11 22:25:45 [main] INFO  com.framework.pages.DashboardPage - logout
+2026-05-11 22:25:45 [main] INFO  com.framework.pages.DashboardPage - click: element
+2026-05-11 22:25:45 [main] INFO  com.framework.utils.TestUtils - Screenshot [PASS/step_02] → reports\2026-05-11_222458\PASS\TC005_Logout\step_02.png
+2026-05-11 22:25:45 [main] INFO  com.framework.utils.TestUtils - Screenshot [PASS/final] → reports\2026-05-11_222458\PASS\TC005_Logout\final.png
+2026-05-11 22:25:46 [main] INFO  com.framework.base.BaseTest - ----- END: TC005_Logout | PASS -----
+2026-05-11 22:25:46 [main] INFO  com.framework.base.BaseTest - ----- START: TC006_DataDrivenLogin -----
+2026-05-11 22:25:46 [main] INFO  com.framework.utils.ReportManager - Test started: TC006_DataDrivenLogin
+2026-05-11 22:25:46 [main] INFO  com.framework.base.DriverManager - Browser: chrome | headless: false
+2026-05-11 22:25:47 [main] INFO  com.framework.base.DriverManager - Driver initialised: ChromeDriver
+2026-05-11 22:25:51 [main] INFO  com.framework.base.BaseTest - URL: https://the-internet.herokuapp.com/login
+2026-05-11 22:25:51 [main] INFO  com.framework.pages.LoginPage - enterUsername: 'tomsmith'
+2026-05-11 22:25:51 [main] INFO  com.framework.pages.LoginPage - type 'tomsmith'
+2026-05-11 22:25:51 [main] INFO  com.framework.pages.LoginPage - enterPassword: '****'
+2026-05-11 22:25:51 [main] INFO  com.framework.pages.LoginPage - type 'SuperSecretPassword!'
+2026-05-11 22:25:51 [main] INFO  com.framework.pages.LoginPage - clickLogin
+2026-05-11 22:25:52 [main] INFO  com.framework.pages.LoginPage - click: element
+2026-05-11 22:25:53 [main] INFO  com.framework.utils.TestUtils - Screenshot [PASS/step_01] → reports\2026-05-11_222458\PASS\TC006_DataDriven_tomsmith\step_01.png
+2026-05-11 22:25:53 [main] INFO  com.framework.utils.TestUtils - Screenshot [PASS/final] → reports\2026-05-11_222458\PASS\TC006_DataDrivenLogin\final.png
+2026-05-11 22:25:53 [main] INFO  com.framework.base.BaseTest - ----- END: TC006_DataDrivenLogin | PASS -----
+2026-05-11 22:25:53 [main] INFO  com.framework.base.BaseTest - ----- START: TC006_DataDrivenLogin -----
+2026-05-11 22:25:53 [main] INFO  com.framework.utils.ReportManager - Test started: TC006_DataDrivenLogin
+2026-05-11 22:25:53 [main] INFO  com.framework.base.DriverManager - Browser: chrome | headless: false
+2026-05-11 22:25:54 [main] INFO  com.framework.base.DriverManager - Driver initialised: ChromeDriver
+2026-05-11 22:26:01 [main] INFO  com.framework.base.BaseTest - URL: https://the-internet.herokuapp.com/login
+2026-05-11 22:26:01 [main] INFO  com.framework.pages.LoginPage - enterUsername: 'bad_user'
+2026-05-11 22:26:01 [main] INFO  com.framework.pages.LoginPage - type 'bad_user'
+2026-05-11 22:26:01 [main] INFO  com.framework.pages.LoginPage - enterPassword: '****'
+2026-05-11 22:26:01 [main] INFO  com.framework.pages.LoginPage - type 'bad_pass'
+2026-05-11 22:26:01 [main] INFO  com.framework.pages.LoginPage - clickLogin
+2026-05-11 22:26:01 [main] INFO  com.framework.pages.LoginPage - click: element
+2026-05-11 22:26:03 [main] INFO  com.framework.utils.TestUtils - Screenshot [FAIL/step_01] → reports\2026-05-11_222458\FAIL\TC006_DataDriven_bad_user\step_01.png
+2026-05-11 22:26:03 [main] INFO  com.framework.utils.TestUtils - Screenshot [PASS/final] → reports\2026-05-11_222458\PASS\TC006_DataDrivenLogin\final.png
+2026-05-11 22:26:03 [main] INFO  com.framework.base.BaseTest - ----- END: TC006_DataDrivenLogin | PASS -----
+2026-05-11 22:26:03 [main] INFO  com.framework.base.BaseTest - ----- START: TC006_DataDrivenLogin -----
+2026-05-11 22:26:03 [main] INFO  com.framework.utils.ReportManager - Test started: TC006_DataDrivenLogin
+2026-05-11 22:26:03 [main] INFO  com.framework.base.DriverManager - Browser: chrome | headless: false
+2026-05-11 22:26:04 [main] INFO  com.framework.base.DriverManager - Driver initialised: ChromeDriver
+2026-05-11 22:26:10 [main] INFO  com.framework.base.BaseTest - URL: https://the-internet.herokuapp.com/login
+2026-05-11 22:26:10 [main] INFO  com.framework.pages.LoginPage - enterUsername: ''
+2026-05-11 22:26:10 [main] INFO  com.framework.pages.LoginPage - type ''
+2026-05-11 22:26:10 [main] INFO  com.framework.pages.LoginPage - enterPassword: '****'
+2026-05-11 22:26:10 [main] INFO  com.framework.pages.LoginPage - type ''
+2026-05-11 22:26:11 [main] INFO  com.framework.pages.LoginPage - clickLogin
+2026-05-11 22:26:11 [main] INFO  com.framework.pages.LoginPage - click: element
+2026-05-11 22:26:12 [main] INFO  com.framework.utils.TestUtils - Screenshot [FAIL/step_01] → reports\2026-05-11_222458\FAIL\TC006_DataDriven_\step_01.png
+2026-05-11 22:26:12 [main] INFO  com.framework.utils.TestUtils - Screenshot [PASS/final] → reports\2026-05-11_222458\PASS\TC006_DataDrivenLogin\final.png
+2026-05-11 22:26:12 [main] INFO  com.framework.base.BaseTest - ----- END: TC006_DataDrivenLogin | PASS -----
+2026-05-11 22:26:13 [main] INFO  com.framework.utils.ReportManager - Reports flushed to: reports\2026-05-11_222458
+2026-05-11 22:26:13 [main] INFO  com.framework.base.BaseTest - ===== SUITE END =====

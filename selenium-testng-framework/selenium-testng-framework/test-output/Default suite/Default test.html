@@ -1,0 +1,120 @@
+<html>
+<head>
+<title>TestNG:  Default test</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>Default test</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>8/0/0</td>
+</tr><tr>
+<td>Started on:</td><td>Mon May 11 22:24:58 IST 2026</td>
+</tr>
+<tr><td>Total time:</td><td>73 seconds (73594 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='com.framework.tests.LoginTest.TC006_DataDrivenLogin()'><b>TC006_DataDrivenLogin</b><br>Test class: com.framework.tests.LoginTest<br>Test method: TC006 – Data-driven login covering multiple credential sets<br>Parameters: bad_user, bad_pass, false</td>
+<td></td>
+<td>2</td>
+<td>com.framework.tests.LoginTest@3eeb318f</td></tr>
+<tr>
+<td title='com.framework.tests.LoginTest.TC004_JsClickLogin()'><b>TC004_JsClickLogin</b><br>Test class: com.framework.tests.LoginTest<br>Test method: TC004 – Login using JavaScriptExecutor click</td>
+<td></td>
+<td>1</td>
+<td>com.framework.tests.LoginTest@3eeb318f</td></tr>
+<tr>
+<td title='com.framework.tests.LoginTest.TC001_SuccessfulLogin()'><b>TC001_SuccessfulLogin</b><br>Test class: com.framework.tests.LoginTest<br>Test method: TC001 – Valid credentials should log the user in</td>
+<td></td>
+<td>6</td>
+<td>com.framework.tests.LoginTest@3eeb318f</td></tr>
+<tr>
+<td title='com.framework.tests.LoginTest.TC003_EmptyCredentials()'><b>TC003_EmptyCredentials</b><br>Test class: com.framework.tests.LoginTest<br>Test method: TC003 – Empty credentials should show an error</td>
+<td></td>
+<td>1</td>
+<td>com.framework.tests.LoginTest@3eeb318f</td></tr>
+<tr>
+<td title='com.framework.tests.LoginTest.TC005_Logout()'><b>TC005_Logout</b><br>Test class: com.framework.tests.LoginTest<br>Test method: TC005 – User should be able to log out</td>
+<td></td>
+<td>2</td>
+<td>com.framework.tests.LoginTest@3eeb318f</td></tr>
+<tr>
+<td title='com.framework.tests.LoginTest.TC006_DataDrivenLogin()'><b>TC006_DataDrivenLogin</b><br>Test class: com.framework.tests.LoginTest<br>Test method: TC006 – Data-driven login covering multiple credential sets<br>Parameters: tomsmith, SuperSecretPassword!, true</td>
+<td></td>
+<td>1</td>
+<td>com.framework.tests.LoginTest@3eeb318f</td></tr>
+<tr>
+<td title='com.framework.tests.LoginTest.TC002_InvalidCredentials()'><b>TC002_InvalidCredentials</b><br>Test class: com.framework.tests.LoginTest<br>Test method: TC002 – Invalid credentials should show an error</td>
+<td></td>
+<td>1</td>
+<td>com.framework.tests.LoginTest@3eeb318f</td></tr>
+<tr>
+<td title='com.framework.tests.LoginTest.TC006_DataDrivenLogin()'><b>TC006_DataDrivenLogin</b><br>Test class: com.framework.tests.LoginTest<br>Test method: TC006 – Data-driven login covering multiple credential sets<br>Parameters: , , false</td>
+<td></td>
+<td>1</td>
+<td>com.framework.tests.LoginTest@3eeb318f</td></tr>
+</table><p>
+</body>
+</html>
