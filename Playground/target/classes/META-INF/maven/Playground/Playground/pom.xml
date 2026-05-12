@@ -22,7 +22,11 @@
     <version>4.38.0</version>
    
 </dependency>
-
+<dependency>
+    <groupId>com.aventstack</groupId>
+    <artifactId>extentreports</artifactId>
+    <version>5.1.1</version>
+</dependency>
 <!-- Source: https://mvnrepository.com/artifact/org.seleniumhq.selenium/selenium-server -->
 <dependency>
     <groupId>org.seleniumhq.selenium</groupId>
@@ -52,5 +56,12 @@
     <artifactId>webdrivermanager</artifactId>
     <version>6.3.3</version>
 </dependency>
+ <!-- Extent Reports -->
+        <dependency>
+            <groupId>com.aventstack</groupId>
+            <artifactId>extentreports</artifactId>
+            <version>5.1.1</version>
+        </dependency>
+
   </dependencies>
 </project>
