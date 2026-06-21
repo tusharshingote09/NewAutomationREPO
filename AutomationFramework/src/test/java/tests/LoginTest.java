@@ -12,25 +12,18 @@ public class LoginTest extends BaseTest {
 
 	@Test
 	public void verifyLogin() {
-
-	    ScreenshotUtils.setTestCaseNo("TC_01");
+		public String tcID = "TC_001";
+		takeStep(tcID, "Step_1_Navigation");
 
 	    LoginPage login =
 	            new LoginPage(driver);
 
-	    ScreenshotUtils.capturePassScreenshot(
-	            driver,
-	            "TC_01",
-	            "Step_01_Login");
-
+	    takeStep(tcID, "Step_2_Login_Details_Entered");
 	    login.login(
 	            TestData.username,
 	            TestData.password);
 
-	    ScreenshotUtils.capturePassScreenshot(
-	            driver,
-	            "TC_01",
-	            "Step_02_After_Login");
+	    takeStep(tcID, "Step_3_Dashboard_Verification");
 	}}
 
 
